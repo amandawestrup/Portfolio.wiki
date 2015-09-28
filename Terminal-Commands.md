@@ -2,7 +2,7 @@
 
 Change directories
 
-    cd
+    cd name_of_directory
 
 Get the present working directory
 
